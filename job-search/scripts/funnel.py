@@ -124,6 +124,9 @@ def main():
         "grade": lambda r: r.get("grade") or "unknown",
         "source": lambda r: r.get("source") or "unknown",
         "time to apply": lambda r: hours_bucket(r.get("hours_after_post")),
+        "contact_type": lambda r: r.get("contact_type") or "unknown",
+        "role_family": lambda r: r.get("role_family") or "unknown",
+        "experiment arm": lambda r: r.get("experiment") or "none",
     }
     for name, key in dims.items():
         groups = defaultdict(list)

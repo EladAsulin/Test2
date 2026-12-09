@@ -1,1 +1,1 @@
-id,date_found,company,title,url,source,location,grade,score,status,applied_date,channel,cv_version,cover_letter,outreach,referral,hours_after_post,last_update,outcome_stage,notes
+id,date_found,company,title,role_family,url,source,location,ats,grade,score,status,applied_date,channel,cv_version,cover_letter,outreach,contact_type,referral,hours_after_post,followups_sent,experiment,first_response_date,last_update,outcome_stage,notes
