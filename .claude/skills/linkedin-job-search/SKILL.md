@@ -13,6 +13,14 @@ description: Daily scan for new job postings (LinkedIn first, then other boards)
 The cloud environment cannot browse linkedin.com directly, and logging in with a bot is against
 LinkedIn's rules. Use **WebSearch** against the public, indexed job pages:
 
+> **Lesson from the first run (2026-12-09):** the search tool ignores `site:linkedin.com/jobs/view`.
+> LinkedIn jobs surface through mirrors instead: **jobify360.co.il** (URL `jobs/<LinkedIn job id>-in`, so the
+> original is `https://www.linkedin.com/jobs/view/<id>`), **builtin.com**, AllJobs, Drushim, Marketing Monk
+> (Comeet-sourced), The Muse, Workable. Page fetching is blocked in the cloud environment, so freshness often
+> can't be verified: say so in the list and mark listings with a visible date older than 30 days.
+> When the original URL isn't known, give a LinkedIn search link:
+> `https://www.linkedin.com/jobs/search/?keywords=<title>%20<company>&location=Israel`.
+
 - For each target title T and location L in the profile, run queries like:
   - `site:linkedin.com/jobs/view "T" L`
   - `site:linkedin.com/jobs/view "T" L "Easy Apply"` (optional)
@@ -20,6 +28,9 @@ LinkedIn's rules. Use **WebSearch** against the public, indexed job pages:
 - Then the secondary sources listed in the profile (e.g. Comeet `site:comeet.com/jobs`,
   Greenhouse `site:boards.greenhouse.io`, Lever `site:jobs.lever.co`, Ashby `site:jobs.ashbyhq.com`,
   AllJobs, Drushim, company career pages of the profile's target companies).
+- Also search LinkedIn **posts** where people announce hiring (`site:linkedin.com/posts "hiring" "video editor"`,
+  `site:linkedin.com/posts "מחפשים" "עורך וידאו"`): many creative/video jobs are only announced as posts.
+  The "apply" route for these is a direct message to the poster.
 - Prefer results from the last 1–3 days. Applying early matters (see the application skill).
 - Send independent searches in parallel. Aim for 15–40 candidate postings before filtering.
 
@@ -36,7 +47,7 @@ the company is on the target list.
 |---|---|
 | Must-have skills / experience overlap with CV | 35 |
 | Title & seniority fit | 20 |
-| Location / remote / hybrid fit | 15 |
+| Location fit per profile.md "Location" (remote or bike radius = full; partial list = ½; else 0 → usually drop) | 15 |
 | Freshness (≤24h = full, ≤3d = ¾, ≤7d = ½, older = ¼) | 15 |
 | Company preference (target list, industry, size) | 10 |
 | Boost from learnings.md (similar jobs got responses) | ±5 |
@@ -68,9 +79,15 @@ one line each
 One row per new A/B job (C jobs too, with status `skipped`) using the existing header.
 Leave application columns empty; `status=new`. Use the next free `id` (J0001, J0002…).
 
-## 6. Finish
+## 6. Deliver
+- Email the A+B list to the user (Gmail `send_message` to the user's own address, subject
+  `משרות חדשות YYYY-MM-DD: N (A: x)`, HTML body: one block per job with title, company, link, why, next step).
+  If there are 0 new A/B jobs, send a one-line email anyway so the user knows the scan ran.
+
+## 7. Finish
 - Run `python3 job-search/scripts/funnel.py --brief` and add its output at the bottom of the daily list.
 - If it's Sunday (or 10+ outcomes changed since the last retrospective), run the retrospective in
   `.claude/skills/job-application/SKILL.md`.
 - Commit `job-search/` with message `jobs: daily scan YYYY-MM-DD (N new)` and push.
+  If the push fails, back up `.claude/` + `job-search/` to Google Drive (see job-search/README.md "Backup").
 - Reply with the A-list only (title, company, link, one-line why).
