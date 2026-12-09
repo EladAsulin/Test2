@@ -28,3 +28,8 @@
 - `J0004 דחו אחרי ראיון ראשון`
 - `תריץ רטרוספקטיבה`
 - `python3 job-search/scripts/funnel.py` (דוח המשפך המלא)
+
+## גיבוי (כל עוד אין גישה ל-GitHub)
+בכל ריצה שבה ה-push נכשל, הסוכן מעלה ל-Google Drive קובץ `job-agent-backup-YYYY-MM-DD.tar.gz`
+עם `.claude/` ו-`job-search/`. אם הסביבה נבנתה מחדש, הסוכן משחזר אותה מהגיבוי האחרון לפני הסריקה.
+(Restore: download the newest backup from Drive and run `tar xzf <file>` in the repo root.)
