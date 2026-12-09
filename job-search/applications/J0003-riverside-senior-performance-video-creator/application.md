@@ -53,6 +53,6 @@
 ## 5. תשובות לשאלות סינון צפויות
 - **Years of experience creating video:** 25+.
 - **Experience with paid social / performance creative:** לענות בכנות: "Social-first campaign and short-form work for the Histadrut and political campaigns; AI short-form for social since 2021." אם יש מספרים, להוסיף.
-- **AI tools:** Kling, Higgsfield, Suno, DaVinci Resolve (automated edit pipeline); [Runway / ComfyUI, אם השתמשת].
+- **AI tools:** Kling, Higgsfield, Runway, ComfyUI, Weavy, Flow, Suno; DaVinci Resolve (automated edit pipeline).
 - **Salary (gross monthly):** לא ממלאים לפני שאתה מאשר. הצעה: ₪22,000–28,000. זו הצעה לדיון, לא נתון שוק מאומת.
 - **On-site/hybrid in Tel Aviv:** Yes.

@@ -9,7 +9,7 @@ AI video creator and director with 25+ years in film, TV and commercial producti
 ## Experience
 **AI Film Director & Generative Video Producer** | Elad Asulin Ltd. | 2021 to present
 - AI-generated films and ads for brands, public institutions and nonprofits, from concept and script to final grade.
-- Generation pipelines across platforms (Kling, Higgsfield, Suno) that keep characters, locations and look consistent across shots.
+- Generation pipelines across platforms (Kling, Higgsfield, Runway, ComfyUI, Weavy, Flow, Suno) that keep characters, locations and look consistent across shots.
 - Satirical AI short-form for social platforms (9:16), built around the first two seconds.
 - Automated edit pipeline: transcription → auto-assembled DaVinci Resolve timelines, cutting first-assembly time on footage-heavy projects.
 
@@ -32,7 +32,7 @@ AI video creator and director with 25+ years in film, TV and commercial producti
 - Editor/director, docu-reality and documentaries for Channel 8, Kids Channel, Reshet, Israel Museum
 
 ## Skills
-Generative AI video, image and music (Kling, Higgsfield, Suno[, ComfyUI, Runway, Weavy, Flow: only those you use]) · Video ads & short-form 9:16 · Editing (Premiere Pro, Avid, DaVinci Resolve) · Motion graphics (After Effects) · Color grading · Scriptwriting and concept · Workflow automation
+Generative AI video, image and music (Kling, Higgsfield, Runway, ComfyUI, Weavy, Flow, Suno) · Video ads & short-form 9:16 · Editing (Premiere Pro, Avid, DaVinci Resolve) · Motion graphics (After Effects) · Color grading · Scriptwriting and concept · Workflow automation
 
 ## Education
 Sam Spiegel Film & Television School, Jerusalem | 2003 to 2008

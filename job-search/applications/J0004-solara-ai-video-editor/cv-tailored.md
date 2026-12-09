@@ -19,7 +19,7 @@ Video editor and colorist with 25+ years in TV, documentary and brand film. I cu
 
 **AI Film Director & Generative Video Producer** | Elad Asulin Ltd. | 2021 to present
 - AI-generated films and ads for brands, public institutions and nonprofits, from concept and script to final grade.
-- Generation pipelines across platforms (Kling, Higgsfield, Suno) that keep characters, locations and look consistent across shots.
+- Generation pipelines across platforms (Kling, Higgsfield, Runway, ComfyUI, Weavy, Flow, Suno) that keep characters, locations and look consistent across shots.
 - Satirical AI short-form for social platforms (9:16), built around the first two seconds.
 - Automated edit pipeline: transcription → auto-assembled DaVinci Resolve timelines, cutting first-assembly time on footage-heavy projects.
 
@@ -32,7 +32,7 @@ Video editor and colorist with 25+ years in TV, documentary and brand film. I cu
 - Editor/director, docu-reality and documentaries for Channel 8, Kids Channel, Reshet, Israel Museum
 
 ## Skills
-Editing (Premiere Pro, Avid Media Composer, DaVinci Resolve) · Color grading (DaVinci Resolve) · Motion graphics (After Effects) · Production and camera · Generative AI video (Kling, Higgsfield) · Subtitles and deliverables
+Editing (Premiere Pro, Avid Media Composer, DaVinci Resolve) · Color grading (DaVinci Resolve) · Motion graphics (After Effects) · Production and camera · Generative AI video (Kling, Higgsfield, Runway, ComfyUI) · Subtitles and deliverables
 
 ## Education
 Sam Spiegel Film & Television School, Jerusalem | 2003 to 2008
