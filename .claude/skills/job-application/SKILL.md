@@ -55,6 +55,10 @@ Read the posting (WebFetch / web-fetch agent) and the user's `profile.md` + CV.
   the user honestly and recommend skipping.
 - Red flags: payment requested, WhatsApp/Telegram-only contact, Gmail "recruiter", vague company,
   salary far above market → warn, do not prepare.
+- Content check: search what the company actually does. Adult/NSFW content, gambling, forex → tell the
+  user and ask before preparing (EverAI, 2026-12-09: "AI companionship" with explicit content).
+- Still open? Search the title + company on 2–3 boards; a board saying "no longer accepting" or a
+  6+ month-old post → mark `skipped` with the reason (Navan, 2026-12-09).
 
 ## B. Find the warm path (10 min, the highest-leverage step)
 Via WebSearch (public info only):
