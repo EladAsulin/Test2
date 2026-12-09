@@ -6,7 +6,7 @@ Usage:
   python3 job-search/scripts/funnel.py --brief    # one-paragraph summary for the daily list
 
 Status values (column `status`):
-  new, skipped                         -> not applied
+  new, skipped, prepared               -> not applied (prepared = package ready, not submitted)
   applied                              -> applied, nothing heard yet
   ghosted                              -> applied, no answer after 21 days
   rejected                             -> got an answer (negative)
@@ -31,7 +31,7 @@ GHOST_DAYS = 21
 def stage_of(row):
     """Furthest funnel stage reached (index into STAGES), or None if not applied."""
     status = (row.get("status") or "").strip().lower()
-    if status in ("", "new", "skipped"):
+    if status in ("", "new", "skipped", "prepared"):
         return None
     rank = RANK.get(status, 0)
     rank = max(rank, RANK.get((row.get("outcome_stage") or "").strip().lower(), 0))
