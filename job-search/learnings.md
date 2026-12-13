@@ -17,3 +17,10 @@ CV-wording A/B tests are off the table: they need ~430 applications per arm.
 
 ## Log
 _(empty: first retrospective after ~10 applications)_
+
+## Retrospective 2026-12-13 (week 1)
+- Data: 55 jobs tracked (A: 15, B: ~29, C: ~11), 3 packages prepared (J0001, J0003, J0004), **0 applications reported**. n=0, so there is nothing to decide yet.
+- Observation (scan, not outcomes): most good jobs surface through mirrors (Jobify360, Builtin, Dreamwork/Freehire, Remotive). Many are reposts or old, and freshness can't be verified here.
+- Leaky stage: **prepared → submitted**. The bottleneck is the user's time and decisions, not targeting.
+- Playbook: no change (stays v1). No experiment started, because no applications yet.
+- Next: once 5+ applications are logged, start E1/E2 per the plan.
