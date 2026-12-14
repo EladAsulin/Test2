@@ -21,6 +21,17 @@ LinkedIn's rules. Use **WebSearch** against the public, indexed job pages:
 > When the original URL isn't known, give a LinkedIn search link:
 > `https://www.linkedin.com/jobs/search/?keywords=<title>%20<company>&location=Israel`.
 
+> **Permanent rule from Elad (2026-12-14): never link to a person's profile.** A LinkedIn item goes into the list
+> only with a link to the job ad itself or to the recruiting post itself. Never use a `linkedin.com/in/...` profile URL.
+> Why: on 12-14, J0056 linked to a freelancer's profile ("one man production house"). That profile had no
+> recruiting post, and the freelancer was looking for clients, so the item was not a job.
+> - Before an item that came from a profile or a search snippet enters the list, confirm the actual post or ad
+>   recruits for a role.
+> - No direct link to the post or ad → leave the item out.
+> - Can't verify the item → write "לא מאומת" next to it instead of a score/grade.
+> - A snippet saying "We're hiring" next to a person's name is not proof. Freelancers advertise themselves the same way.
+> - In the email, put plain URLs in the href. Gmail may still show them wrapped in google.com/url when you view them.
+
 - For each target title T and location L in the profile, run queries like:
   - `site:linkedin.com/jobs/view "T" L`
   - `site:linkedin.com/jobs/view "T" L "Easy Apply"` (optional)
