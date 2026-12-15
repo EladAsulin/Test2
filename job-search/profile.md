@@ -4,7 +4,7 @@
 ## Who I am
 - Current role: AI Film Director & Generative Video Producer, founder of Elad Asulin Ltd. (2019–present)
 - Experience: 25+ years in film, TV and commercial production; generative-AI filmmaking since 2021
-- Key skills (most important first): generative AI video (Kling, Higgsfield, Runway, ComfyUI, Weavy, Flow, Suno, multi-platform pipelines with
+- Key skills (most important first): generative AI video (Kling, Higgsfield, Runway, Veo, ComfyUI, Weavy, Flow, Suno, multi-platform pipelines with
   consistent characters), directing, editing (Avid, Premiere, DaVinci Resolve), color grading (Resolve),
   cinematography & lighting, motion graphics (After Effects), scriptwriting/concept, vibe coding & automated
   post pipelines (transcription → auto-assembled Resolve timelines)

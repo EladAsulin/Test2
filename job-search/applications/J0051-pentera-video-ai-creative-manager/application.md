@@ -15,7 +15,7 @@
 |---|---|---|
 | קונספט, תסריט, סטוריבורד | בימוי ותסריט לסרטי מותג ולקמפיינים, Sam Spiegel | — |
 | בימוי צילומים וניהול צוותים חיצוניים | ראש מחלקת וידאו ב-Yesh Atid (2013–15), הפקות ל-Wix, SAP ו-Google | — |
-| Runway / Kling / Veo | Kling ו-Runway באופן שוטף, ועוד pipelines ב-ComfyUI, Weavy ו-Flow | **Veo:** השתמשת? אם כן, להוסיף. אם לא, לא לכתוב |
+| Runway / Kling / Veo | עבודה שוטפת בשלושתם, ועוד pipelines ב-ComfyUI, Weavy ו-Flow | — |
 | צילום ותאורה (יתרון) | DP של הפיצ'ר NEGATIVE, 25 שנות צילום | — (יתרון חזק) |
 | סרטי השקת מוצר B2B | SAP, Infinidat (אחסון ארגוני), Google YouTube Hub, Wix | **סייבר:** אין לך ניסיון ישיר. כדאי להציג את זה כ"הסברת מוצר טכני מורכב לקהל עסקי" |
 | סושיאל | 100+ סרטונים להסתדרות, קצרים 9:16 | — |
@@ -41,7 +41,7 @@
 >
 > What I'd bring to Pentera's marketing team:
 > - Technical products, explained on screen. Brand and product films for SAP, Infinidat, Google's YouTube Hub and Wix taught me to turn complex B2B products into short, clear stories for business audiences.
-> - AI production that still looks like film. I work daily in Kling and Runway, with pipelines in ComfyUI, Weavy and Flow that keep characters and look consistent across shots.
+> - AI production that still looks like film. I work daily in Kling, Runway and Veo, with pipelines in ComfyUI, Weavy and Flow that keep characters and look consistent across shots.
 > - Shoots run well. I'm the director of photography on the feature film NEGATIVE, and I ran the video department of a national election campaign, managing crews, freelancers and fast deadlines.
 >
 > I'm based in Tel Aviv and would enjoy building a library of launch, campaign and social video for a product as visual as simulated attacks.
@@ -51,22 +51,22 @@
 > Elad Asulin
 
 ## 2. הודעה ל-Creative Director (בערך 70 מילים, אחרי ההגשה)
-> Hi [Name], I just applied for the Video and AI Creative Manager role on your team. Short version: 25 years of directing and shooting (DP on the feature NEGATIVE), product films for SAP and Infinidat, and AI video production in Kling and Runway since 2021. Here's a 40-second AI product piece: [link]. Happy to sketch a launch-video concept for a Pentera feature if useful.
+> Hi [Name], I just applied for the Video and AI Creative Manager role on your team. Short version: 25 years of directing and shooting (DP on the feature NEGATIVE), product films for SAP and Infinidat, and AI video production in Kling, Runway and Veo since 2021. Here's a 40-second AI product piece: [link]. Happy to sketch a launch-video concept for a Pentera feature if useful.
 
 **הזמנה לקשר (עד 200 תווים, אם אין לך LinkedIn Premium):**
-> Hi [Name], I applied for Video & AI Creative Manager. Director/DP + AI video (Kling, Runway), product films for SAP and Infinidat. Would be glad to connect.
+> Hi [Name], I applied for Video & AI Creative Manager. Director/DP + AI video (Kling, Runway, Veo), product films for SAP and Infinidat. Would be glad to connect.
 
 ## 3. הודעה למגייסת (אחרי 7 ימים אם אין תגובה)
-> Hi [Name], I applied for Video and AI Creative Manager on [date]. Quick fit: (1) concept, script, direction and shooting end to end; (2) generative video in Kling and Runway since 2021; (3) Tel Aviv, hybrid works. Showreel: [link]. Happy to answer anything that helps screening.
+> Hi [Name], I applied for Video and AI Creative Manager on [date]. Quick fit: (1) concept, script, direction and shooting end to end; (2) generative video in Kling, Runway and Veo since 2021; (3) Tel Aviv, hybrid works. Showreel: [link]. Happy to answer anything that helps screening.
 
 ## 4. Follow-up (אחרי 3–5 ימי עבודה, באותו שרשור)
 > Hi [Name], following up on the Video and AI Creative Manager role. Since I wrote, I made a short concept piece on how I'd show [Pentera feature] in 30 seconds: [link]. Glad to talk if the timing works.
 
 ## 5. תשובות לשאלות סינון צפויות
 - **Years of video/creative production experience:** 25+.
-- **Generative AI video tools:** Kling, Runway, Higgsfield, ComfyUI, Weavy, Flow (וגם Veo, רק אם באמת עבדת איתו).
+- **Generative AI video tools:** Kling, Runway, Veo, Higgsfield, ComfyUI, Weavy, Flow.
 - **Professional camera and lighting experience:** Yes. Director of photography on a feature film, plus 25 years of commercial shoots.
 - **Managing external crews/vendors:** Yes. Head of video for national election campaigns (2013–2015), and production of brand films.
 - **Hybrid in Tel Aviv:** Yes.
-- **Salary (gross monthly):** **לא ממלאים לפני שאתה מאשר.** המשרה כתובה ברמת ביניים (2+ שנים). הצעה לדיון: ₪22,000–28,000. זה לא נתון שוק מאומת. אם יש שדה חובה, אפשר לכתוב "Open, flexible for the right role".
+- **Salary:** לא רושמים סכום. אם השדה חובה: "Open, flexible for the right role".
 - **Cybersecurity experience:** בכנות: "No direct cyber background; extensive experience making complex B2B tech products (SAP, Infinidat) clear on video."
