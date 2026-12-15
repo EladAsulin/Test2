@@ -46,12 +46,12 @@
 >
 > I'm based in Tel Aviv and would enjoy building a library of launch, campaign and social video for a product as visual as simulated attacks.
 >
-> Showreel: [link]
+> Portfolio: eladasulin.github.io [+ direct link to 1–2 best pieces]
 >
 > Elad Asulin
 
 ## 2. הודעה ל-Creative Director (בערך 70 מילים, אחרי ההגשה)
-> Hi [Name], I just applied for the Video and AI Creative Manager role on your team. Short version: 25 years of directing and shooting (DP on the feature NEGATIVE), product films for SAP and Infinidat, and AI video production in Kling, Runway and Veo since 2021. Here's a 40-second AI product piece: [link]. Happy to sketch a launch-video concept for a Pentera feature if useful.
+> Hi [Name], I just applied for the Video and AI Creative Manager role on your team. Short version: 25 years of directing and shooting (DP on the feature NEGATIVE), product films for SAP and Infinidat, and AI video production in Kling, Runway and Veo since 2021. Portfolio: eladasulin.github.io. Happy to sketch a launch-video concept for a Pentera feature if useful.
 
 **הזמנה לקשר (עד 200 תווים, אם אין לך LinkedIn Premium):**
 > Hi [Name], I applied for Video & AI Creative Manager. Director/DP + AI video (Kling, Runway, Veo), product films for SAP and Infinidat. Would be glad to connect.

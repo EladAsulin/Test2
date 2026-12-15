@@ -1,7 +1,7 @@
 <!-- Tailored CV for Pentera J0051. Same facts as the master CV; only order and emphasis change. Fill the [brackets]. Export as a one-column PDF. -->
 # Elad Asulin
 **Video & AI Creative Lead · Director & Cinematographer**
-Tel Aviv, Israel · [phone] · [email] · linkedin.com/in/elad-asulin-49a96b20 · Showreel: [link]
+Tel Aviv, Israel · [phone] · [email] · linkedin.com/in/elad-asulin-49a96b20 · eladasulin.github.io
 
 ## Profile
 Video creator who takes work from concept, script and storyboard through directing, shooting and finishing, with generative AI production since 2021. 25+ years of directing and cinematography, including product and brand films for SAP, Infinidat, Google's YouTube Hub and Wix. Used to running shoots, crews and freelancers on tight deadlines.
