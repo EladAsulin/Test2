@@ -24,3 +24,5 @@ _(empty: first retrospective after ~10 applications)_
 - Leaky stage: **prepared → submitted**. The bottleneck is the user's time and decisions, not targeting.
 - Playbook: no change (stays v1). No experiment started, because no applications yet.
 - Next: once 5+ applications are logged, start E1/E2 per the plan.
+
+- 2026-12-17: J0059 Superside (found via Remotive mirror, "posted yesterday") was already gone when Elad checked 2 days later. Mirror listings can lag or outlive the real ad: for A-grade remote roles, flag "verify on company careers page" and treat them as time-critical (same-day).
