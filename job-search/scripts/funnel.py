@@ -7,6 +7,7 @@ Usage:
 
 Status values (column `status`):
   new, skipped, prepared               -> not applied (prepared = package ready, not submitted)
+  closed, invalid                      -> not applied (job closed before applying / not a real job)
   applied                              -> applied, nothing heard yet
   ghosted                              -> applied, no answer after 21 days
   rejected                             -> got an answer (negative)
@@ -31,7 +32,7 @@ GHOST_DAYS = 21
 def stage_of(row):
     """Furthest funnel stage reached (index into STAGES), or None if not applied."""
     status = (row.get("status") or "").strip().lower()
-    if status in ("", "new", "skipped", "prepared"):
+    if status in ("", "new", "skipped", "prepared", "closed", "invalid"):
         return None
     rank = RANK.get(status, 0)
     rank = max(rank, RANK.get((row.get("outcome_stage") or "").strip().lower(), 0))
